@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A representative case study based on service fulfilment API and workflow documentation."><title>Explaining service fulfilment workflows | Divya Mishra</title>
+<style>
+:root{--ink:#202522;--muted:#66716b;--paper:#f7f6f2;--card:#fff;--line:#e4e6df;--green:#315b4b;--mint:#e8eee8;--orange:#c76e45}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}.wrap{width:min(850px,calc(100% - 40px));margin:auto}header{padding:25px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:15px}a{color:var(--green)}.brand{font-weight:750;text-decoration:none;color:var(--ink)}.back{font-size:13px}.hero{padding:65px 0 35px}.eyebrow{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--green);font-weight:800}.hero h1{font-size:clamp(36px,6vw,56px);line-height:1.08;letter-spacing:-.05em;margin:14px 0}.hero p{color:var(--muted);font-size:17px}.notice{background:var(--mint);border-left:3px solid var(--green);padding:14px 17px;font-size:13px;color:#42534a;margin:22px 0 35px}main{padding-bottom:55px}h2{font-size:25px;letter-spacing:-.035em;margin:38px 0 10px}h3{font-size:17px;margin:22px 0 6px}p,li{color:#4d5852}li{margin:7px 0}pre{background:#202a25;color:#edf3ee;padding:18px;overflow:auto;border-radius:5px;font-size:13px;line-height:1.6}code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}blockquote{margin:18px 0;padding:14px 20px;background:#fff;border-left:3px solid var(--orange)}blockquote p{margin:0}footer{border-top:1px solid var(--line);padding:20px 0 35px;color:var(--muted);font-size:12px}
+</style></head><body><div class="wrap"><header><a class="brand" href="../index.html">Divya Mishra.</a><a class="back" href="../index.html#work">← Back to portfolio</a></header><section class="hero"><div class="eyebrow">Selected work / Case study</div><h1>Explaining service fulfilment workflows</h1><p>A representative case study based on service fulfilment API and workflow documentation.</p></section><div class="notice"><strong>Portfolio sample:</strong> This is a sanitized, representative case study prepared for this portfolio. Examples and sample data are illustrative; no confidential employer material is included.</div><main>
+<h2>Context</h2><p>Enterprise service fulfilment spans multiple systems and teams. Concepts such as catalog management and service activation can be clear to individual specialists but difficult for business stakeholders to understand as an end-to-end process.</p>
+<h2>Documentation challenge</h2><p>Explain both what an API does and where it fits in the broader business workflow. The content needs to serve technical readers who need precise interface details and business readers who need process intent, dependencies, and outcomes.</p>
+<h2>Documentation approach</h2><ul><li>Start with the business objective and the user or system initiating the workflow.</li><li>Describe the major stages, decisions, dependencies, and expected outcomes.</li><li>Document API purpose, inputs, outputs, and relevant preconditions.</li><li>Use consistent terms for catalog items, service requests, and activation states.</li><li>Validate process behavior with subject-matter experts before publishing.</li></ul>
+<h2>Illustrative workflow</h2><p>This simplified example is fictional and is included to demonstrate information design only.</p><pre><code>Business request
+      |
+      v
+Check service availability
+      |
+      v
+Select catalog offering
+      |
+      v
+Submit service order
+      |
+      v
+Activate service
+      |
+      v
+Confirm completion</code></pre>
+<h2>Example business-facing explanation</h2><blockquote><p>When a customer requests a service, the fulfilment process checks whether the requested offering is available, captures the order, and coordinates the steps needed to activate the service. The process then returns a status so the requesting system can communicate the outcome.</p></blockquote>
+<h2>Example technical details to capture</h2><ul><li>Triggering event and calling system</li><li>Required identifiers and request fields</li><li>Preconditions and dependencies</li><li>Possible processing and activation states</li><li>Error scenarios, retries, and ownership boundaries</li></ul>
+<h2>My contribution and takeaway</h2><p>I worked on REST API documentation for service fulfilment topics including catalog management and service activation, and helped translate workflow concepts into business-friendly explanations. The most useful documentation connects interface-level detail to the larger process.</p>
+<h2>Skills demonstrated</h2><p>REST API documentation · Business process explanation · Workflow analysis · Technical-to-business communication · Stakeholder review</p></main><footer>© Divya Mishra · Technical Writing Portfolio · <a href="https://www.linkedin.com/in/divya-mishra-298b223a/" target="_blank" rel="noopener">LinkedIn</a></footer></div></body></html>
